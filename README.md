@@ -25,3 +25,15 @@ brew install --cask amrabuelyazid/tap/devspace@alpha
 ```
 
 Devspace keeps itself up to date via Sparkle after installation.
+
+### Sift
+
+Hold-to-talk dictation for macOS 26 (Apple Silicon): your words appear live while you speak, are transcribed on the Mac, and are pasted where you're typing when you let go.
+
+```bash
+brew install --cask amrabuelyazid/tap/sift
+```
+
+*(Use the full `amrabuelyazid/tap/sift` name: Homebrew's own `sift` is an unrelated grep tool.)*
+
+Sift keeps itself up to date via Sparkle after installation.
