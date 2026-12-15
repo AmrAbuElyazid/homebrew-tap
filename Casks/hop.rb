@@ -17,6 +17,7 @@ cask "hop" do
   depends_on macos: :tahoe
 
   app "Hop.app"
+  binary "#{appdir}/Hop.app/Contents/Helpers/hop"
 
   zap trash: [
     "~/Library/Application Support/Hop",
