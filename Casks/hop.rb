@@ -1,15 +1,15 @@
 cask "hop" do
-  version "0.7.1"
-  sha256 "1d70e88744b1b502db44326949102d13c0543274e11f0fe4d658d1ed96b31a5f"
+  version "0.7.2"
+  sha256 "63529fa69731f3fb881e7b25a7761ba839f26e81d2daec5627fb236ced9b9cff"
 
-  url "https://amr.sh/hop/updates/Hop-#{version}.zip"
+  url "https://github.com/AmrAbuElyazid/Hop-browser/releases/download/v#{version}/Hop-#{version}.zip"
   name "Hop"
   desc "WebKit-based browser with spaces and vertical tabs"
   homepage "https://amr.sh/hop"
 
   livecheck do
-    url "https://amr.sh/hop/updates/appcast.xml"
-    strategy :sparkle, &:short_version
+    url :url
+    strategy :github_latest
   end
 
   auto_updates true
