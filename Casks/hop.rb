@@ -1,6 +1,6 @@
 cask "hop" do
-  version "0.6.1"
-  sha256 "6d80a5a99592fa626d4ffe2dd8de4c89d2ec6f7b89ee3f7b76853a778fa508ae"
+  version "0.6.2"
+  sha256 "b3c90f5d8fbc963fd3b514d0d25002b62a2ff3aa82f17d672ccd78d25d8305df"
 
   url "https://amr.sh/hop/updates/Hop-#{version}.zip"
   name "Hop"
