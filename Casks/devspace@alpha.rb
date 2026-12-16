@@ -1,6 +1,6 @@
 cask "devspace@alpha" do
-  version "0.1.4"
-  sha256 "ead3695094ffaa9ca8212cb8082e15b80e604b160fac30e88e0df14fec5195f2"
+  version "0.1.5"
+  sha256 "a9a29399a4715010bf23fc2d94c06884c6a2b975cf8fbaa5720dfec6cc6389fd"
 
   url "https://amr.sh/devspace/updates/Devspace-#{version}.zip"
   name "Devspace (Alpha)"
