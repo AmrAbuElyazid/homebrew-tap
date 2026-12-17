@@ -1,6 +1,6 @@
 cask "hop" do
-  version "0.7.2"
-  sha256 "63529fa69731f3fb881e7b25a7761ba839f26e81d2daec5627fb236ced9b9cff"
+  version "0.7.3"
+  sha256 "55c8719ed9c959dea25d2e5eb3a9aff9c342075da7c4af024fc7eb6c8a9238e7"
 
   url "https://github.com/AmrAbuElyazid/Hop-browser/releases/download/v#{version}/Hop-#{version}.zip"
   name "Hop"
