@@ -1,6 +1,6 @@
 cask "sift" do
-  version "0.1.1"
-  sha256 "b7b28f2dea70051f4676cac99589e54d5ae974eeff740d2ed3d511d9f321aaf1"
+  version "0.1.2"
+  sha256 "4358e6d61e9aa54ff5f8b2fdecc0b0856daa9c33a3c753f1108a602964dc5f41"
 
   url "https://amr.sh/sift/updates/Sift-#{version}.zip"
   name "Sift"
