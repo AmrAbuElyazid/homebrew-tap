@@ -1,6 +1,6 @@
 cask "hop" do
-  version "0.7.12"
-  sha256 "08257761b0faed78e09383b82e0be604cdaafd00961628d8756508491811e051"
+  version "0.7.13"
+  sha256 "a197ada7d1b03266769dd38d638b836af88fe58b3da5657edeea5f7b7f9b2176"
 
   url "https://github.com/AmrAbuElyazid/Hop-browser/releases/download/v#{version}/Hop-#{version}.zip"
   name "Hop"
@@ -14,7 +14,7 @@ cask "hop" do
 
   auto_updates true
   depends_on arch: :arm64
-  depends_on macos: :tahoe
+  depends_on macos: :golden_gate
 
   app "Hop.app"
   binary "#{appdir}/Hop.app/Contents/Helpers/hop"
